@@ -38,4 +38,4 @@ This repository shares information and useful resources related to VPhoneGaga an
 
 ---
 
-For more information, visit [VPhoneGaga.com](https://vphongaga.com/).
+For more information, visit [VPhonGaga.com](https://vphongaga.com/).
